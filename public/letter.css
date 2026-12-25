@@ -1,0 +1,50 @@
+@font-face{font-family:Hanna;src:url(/assets/BMHANNAPro.otf);font-display:swap}
+@font-face{font-family:Pretendard;src:url(/assets/pretendard.woff2);font-weight:100 900;font-display:swap}
+*{box-sizing:border-box}
+html{background:#fcf9f1 radial-gradient(#c9b38a33 .75px,transparent .9px) 0 0/8px 8px}
+body{max-width:1110px;margin:0 auto;padding:0 36px;font:16px/1.6 Pretendard,system-ui,sans-serif;word-break:keep-all;color:#122f50}
+a{color:inherit;text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:4px}
+:focus-visible{outline:3px solid #2672ad;outline-offset:5px}
+nav,.school,header,footer,.eyebrow,.subscribe,summary{display:flex;align-items:center}
+header,footer,summary{justify-content:space-between}header{padding:32px 0}
+.school{gap:9px;font-size:20px;font-weight:750;letter-spacing:-.04em;color:#1669ad}
+nav{gap:26px;font-weight:600;font-size:15px}
+nav a:last-child{border:1px solid #b7c6d4;border-radius:30px;padding:6px 16px}
+article{isolation:isolate;position:relative;background:#fffefa;display:grid;grid-template-columns:1.1fr 1fr;grid-template-rows:auto auto;border:1px solid #e6decf;border-radius:8px;padding:clamp(44px,6vw,74px) clamp(30px,5vw,64px);margin:15px auto 48px;box-shadow:0 16px 24px #64390108,0 3px 6px #70431b0a}
+article:before{content:"";position:absolute;inset:0 0 auto;height:7px;border-radius:8px 8px 0 0;background:repeating-linear-gradient(-52deg,#236898 0 17px,transparent 17px 35px,#e17b55 35px 52px,transparent 52px 70px)}
+p,h1{margin:0}
+.intro{align-self:end}
+.eyebrow{color:#16736e;gap:12px;font-size:17px;font-weight:710}
+.eyebrow:before{content:"";width:26px;border-top:2px solid}
+h1{font:400 clamp(43px,5.75vw,66px)/1.2 Hanna,Pretendard,sans-serif;margin:15px 0 22px;letter-spacing:-.04em}
+h1 span{position:relative;white-space:nowrap}
+h1 span:after{content:"";position:absolute;bottom:4%;left:-3%;z-index:-1;background:#ffda78;width:107%;height:20%;border-radius:52% 21%;transform:rotate(-3deg)}
+.stamp{grid-column:2;grid-row:1/3;align-self:center;isolation:isolate;position:relative;transform:rotate(4deg);width:86%;max-width:360px;justify-self:center;margin:0 0 0 18px;filter:drop-shadow(0 4px 5px #4f36172b)}
+.stamp:before{content:"";position:absolute;inset:-16px;z-index:-1;background:#fff;mask:radial-gradient(circle at 8px 0,transparent 4px,#000 4.7px) 0 0/16px 100% repeat-x,radial-gradient(circle at 8px 100%,transparent 4px,#000 4.7px) 0 0/16px 100% repeat-x,radial-gradient(circle at 0 8px,transparent 4px,#000 4.7px) 0 0/100% 16px repeat-y,radial-gradient(circle at 100% 8px,transparent 4px,#000 4.7px) 0 0/100% 16px repeat-y;mask-composite:intersect}
+.stamp img{width:100%;height:auto;display:block;aspect-ratio:1;object-fit:contain}
+.stamp svg{position:absolute;bottom:1%;left:-20%;width:40%;transform:rotate(-19deg);color:#1c517b;opacity:.84}
+.copy>p:first-child{color:#405569;font-size:clamp(16px,1.64vw,19px);line-height:1.8;letter-spacing:-.018em}
+.subscribe{background:#163b65;color:white;width:fit-content;padding:16px 24px;border-radius:11px;margin-top:32px;font-size:17px;font-weight:680;gap:10px;letter-spacing:-.02em}
+.subscribe:hover{background:#0c5489;text-decoration:none}
+.account{font-size:14px;color:#596b7b;margin-top:15px}
+.account a,details p a{color:#165a93;margin-left:4px;text-decoration:underline;text-underline-offset:3px;font-weight:640}
+section{max-width:800px;margin:auto}
+details{border-bottom:1px solid #dcd7cb}
+summary{cursor:pointer;list-style:none;padding:18px 0;font-weight:650;font-size:17px}
+summary::-webkit-details-marker{display:none}summary:after{content:"+";color:#417193;font-size:21px;font-weight:440;line-height:1}
+details[open] summary:after{content:"−"}details p{padding:0 20px 22px 0;color:#475e73;max-width:630px}
+footer{font-size:14px;color:#566981;margin:54px 0 24px}
+@media(max-width:950px){.subscribe{font-size:15px;padding:14px 18px}.account{font-size:13px}.wide{display:none}.copy{padding-right:32px}.stamp svg{left:-14%}}
+@media(max-width:790px){
+body{max-width:560px;padding:0 18px}header{padding:22px 0}.school{font-size:16px;gap:5px}.school img{width:28px;height:27px}
+nav{font-size:13px;gap:13px}nav a:last-child{padding:4px 11px}
+article{display:flex;align-items:center;flex-direction:column;padding:32px 18px 26px;margin:6px auto 24px;text-align:center}
+.intro{align-self:center}.eyebrow{justify-content:center;gap:7px;font-size:14px}.eyebrow:before{display:none}
+h1{font-size:clamp(36px,10.4vw,49px);margin:6px 0 0}
+.stamp{margin:29px auto 32px;width:63%;max-width:214px;transform:rotate(3deg)}
+.stamp:before{inset:-12px}.stamp svg{left:-23%}
+.copy{padding:0;width:100%}.copy>p:first-child{line-height:1.67;font-size:15px}.wide{display:inline}
+.subscribe{margin:22px auto 0;justify-content:center;padding:14px 8px;gap:6px;width:100%;max-width:342px;font-size:clamp(13px,3.9vw,16px)}
+.subscribe svg{width:18px}.account{margin-top:12px;font-size:13px}summary{font-size:15px;padding:15px 2px}details p{font-size:14px}
+footer{margin:32px 0 18px;font-size:13px}}
+@media(max-width:360px){body{padding:0 12px}article{padding-inline:12px}.school{font-size:15px}nav{gap:8px}.copy>p:first-child{font-size:14px}}
