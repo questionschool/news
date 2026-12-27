@@ -56,27 +56,33 @@
         <p class="account">이미 질문 노트 회원이신가요? <a href="https://note.questionschool.net/#newsletter">로그인하고 구독하기</a></p>
       </div>
     </article>
-    <section class="latest" aria-labelledby="latest-title">
-      <div class="issue-label">최근 편지 <span>제1호</span></div>
-      <h2 id="latest-title"><a href="/letter001.html">새해를 맞이하기 전에 머무를 질문</a></h2>
-      <p>새해에는 정기적으로 편지를 좀 써봐야겠다는 생각이 문득 들었습니다.</p>
-      <div class="read-actions">
-        <button type="button" hidden aria-controls="reader" aria-expanded="false">여기서 펼쳐 읽기</button>
-        <a href="/letter001.html">편지로 이동 <span aria-hidden="true">→</span></a>
-      </div>
-      <iframe id="reader" hidden title="최근 편지 읽기" allow="web-share https://note.questionschool.net; clipboard-write https://note.questionschool.net" referrerpolicy="no-referrer"></iframe>
+    <section class="latest" aria-label="최근 편지">
+      <p id="letter-status" role="status">최근 편지를 불러오고 있어요.</p>
+      <iframe id="reader" hidden title="최근 편지와 답신" allow="web-share https://note.questionschool.net; clipboard-write https://note.questionschool.net" referrerpolicy="no-referrer"></iframe>
     </section>
     <section aria-label="구독 안내">
       <details>
         <summary>질문 노트와 같은 계정을 쓰나요?</summary>
-        <p>네. 땡큐 질문 노트와 웰컴 질문 노트에서 사용하는 계정으로 로그인해 뉴스레터 수신 동의를 선택하고 저장해 주세요. 처음이라면 회원가입 화면에서 수신에 동의할 수 있어요.</p>
+        <p>네. 질문 노트에서 쓰는 계정으로 로그인해 구독을 신청하시면 됩니다. 처음이라면 회원가입 화면에서 뉴스레터 구독 희망과 수신 동의를 모두 선택해 주세요.</p>
+      </details>
+      <details id="missing-letter">
+        <summary>뉴스레터가 오지 않았어요. 어떻게 해야 하나요?</summary>
+        <p><strong>‘구독 희망’만 체크하면 편지가 발송되지 않아요.</strong> 아래 순서대로 수신 설정을 확인해 주세요.</p>
+        <ol>
+          <li><a href="https://note.questionschool.net/#newsletter">구독 관리</a>에서 질문 노트 계정으로 로그인해 주세요.</li>
+          <li>‘뉴스레터 수신 설정’에서 <strong>‘질문예술학교 뉴스레터 구독 희망’</strong>과 <strong>‘뉴스레터 수신 동의’</strong>에 모두 체크해 주세요.</li>
+          <li><strong>‘수신 설정 저장’</strong>을 누른 뒤 ‘현재 구독 중입니다’라는 문구가 보이면 신청이 완료된 거예요.</li>
+        </ol>
+        <p>편지는 가입하신 이메일 주소로 보내 드립니다. 받은편지함에 없다면 스팸함과 프로모션 탭에서도 ‘질문술사의 편지’를 검색해 보세요.</p>
+        <p>수신에 동의한 뒤 발송된 편지를 여전히 받지 못하셨다면 관리자에게 문의해 주세요. 가입하신 이메일 주소와 받지 못한 편지의 제목이나 호수를 알려 주시면 확인해 드릴게요.</p>
+        <p><a href="mailto:thomas@questionschool.net">thomas@questionschool.net</a></p>
       </details>
       <details>
         <summary>구독을 해지하려면 어떻게 하나요?</summary>
-        <p><a href="https://note.questionschool.net/#newsletter">구독 관리</a>에서 뉴스레터 수신 동의를 해제하고 저장해 주세요. 구독을 해지해도 질문 노트 계정과 작성한 기록은 유지됩니다.</p>
+        <p><a href="https://note.questionschool.net/#newsletter">구독 관리</a>에서 ‘뉴스레터 수신 동의’ 체크를 해제하고 ‘수신 설정 저장’을 눌러 주세요. 구독을 해지해도 질문 노트 계정과 작성한 기록은 유지됩니다.</p>
       </details>
     </section>
-    <iframe id="stats" title="회원용 방문자와 구독자 통계" src="https://note.questionschool.net/letter-admin?stats=1" height="0" referrerpolicy="no-referrer"></iframe>
+    <iframe id="stats" title="회원용 방문자와 구독자 통계" height="0" referrerpolicy="no-referrer"></iframe>
   </main>
   <footer><span>© 질문예술학교</span><a href="mailto:thomas@questionschool.net">구독 · 탈퇴 문의</a></footer>
 </body>
