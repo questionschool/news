@@ -2,7 +2,20 @@
   "hosting": {
     "site": "questionschool-news",
     "public": "public",
-    "cleanUrls": true,
+    "cleanUrls": false,
+    "rewrites": [
+      {
+        "regex": "^/letter[0-9]{3,6}\\.html$",
+        "destination": "/letter.html"
+      }
+    ],
+    "redirects": [
+      {
+        "source": "/admin",
+        "destination": "/letter.html",
+        "type": 302
+      }
+    ],
     "headers": [
       {
         "source": "**",
@@ -13,7 +26,7 @@
           },
           {
             "key": "Content-Security-Policy",
-            "value": "default-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; frame-ancestors 'none'; form-action 'none'"
+            "value": "default-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; script-src 'self'; frame-src https://note.questionschool.net; base-uri 'none'; frame-ancestors 'none'; form-action 'none'"
           },
           {
             "key": "X-Content-Type-Options",
