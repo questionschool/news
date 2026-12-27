@@ -6,7 +6,7 @@
     "rewrites": [
       {
         "regex": "^/letter[0-9]{3,6}\\.html$",
-        "destination": "/letter.html"
+        "destination": "/issue.html"
       }
     ],
     "redirects": [
