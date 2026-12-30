@@ -9,6 +9,10 @@
         "destination": "/thanks2026.html"
       },
       {
+        "source": "/thanks2026/wellcome2027.html",
+        "destination": "/thanks2026-admin.html"
+      },
+      {
         "regex": "^/letter[0-9]{3,6}\\.html$",
         "destination": "/issue.html"
       }
