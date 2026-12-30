@@ -5,6 +5,10 @@
     "cleanUrls": false,
     "rewrites": [
       {
+        "source": "/thanks2026",
+        "destination": "/thanks2026.html"
+      },
+      {
         "regex": "^/letter[0-9]{3,6}\\.html$",
         "destination": "/issue.html"
       }
