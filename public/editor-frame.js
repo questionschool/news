@@ -9,7 +9,7 @@ if(!page&&new URLSearchParams(location.search).get("preview")==="1")editor.searc
 if(page){
   editor.searchParams.set("preview","1");
   const title="질문술사의 편지 · 제"+Number(issue)+"호";
-  document.title=title;
+  if(!document.querySelector('link[rel="canonical"]'))document.title=title;
   document.querySelector("iframe").title=title;
 }
 document.querySelector("iframe").src=editor.href;
