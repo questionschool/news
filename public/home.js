@@ -21,7 +21,7 @@ window.addEventListener("message",event=>{
   if(reader.hasAttribute("src"))return;
   if(msg.type==="news:unavailable")statusLine.textContent="최근 편지를 불러오지 못했습니다. 새로고침해 주세요.";
   if(msg.type!=="news:latest"||!/^(?!000$)(?:\d{3}|[1-9]\d{3,5})$/.test(msg.issue))return;
-  reader.title="최근 편지 제"+Number(msg.issue)+"호와 답신";
+  reader.title="최근 편지와 답신 · "+msg.subject;
   reader.src=note+"/letter-admin?preview=1&inline=1&issue="+msg.issue;
   statusLine.hidden=true;
   reader.hidden=false;
